@@ -1,0 +1,5 @@
+[
+  {"person_key": "person-01", "tenant": "clinic-north", "role": "reader", "legacy_account_id": "legacy-A"},
+  {"person_key": "person-01", "tenant": "clinic-south", "role": "editor", "legacy_account_id": "legacy-B"},
+  {"person_key": "person-02", "tenant": "agency-east", "role": "reader", "legacy_account_id": "legacy-C"}
+]
